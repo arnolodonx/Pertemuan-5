@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    padding: 20px;
+    background-color: blue;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+nav h1{
+    color: white;
+}
+
+.navbar_item {
+    display: flex;
+    list-style-type: none;
+    width: 350px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar_item li a {
+    text-decoration: none;
+    color: white;
+}
+
+#About {
+    padding: 50px;
+}
+
+#About h1 {
+    color: blue;
+    font-size: 100px;
+    margin-bottom: 10px;
+}
+
+.paragraph {
+    width: 500px;
+    text-align: justify;
+    padding-left: 20px;
+}
+
+.deskripsi{
+    display: flex;
+}
+
+#Gallery {
+    padding: 50px;
+    background-color: lightblue;
+}
+
+#Gallery h1 {
+    color: blue;
+    font-size: 80px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.cards {
+    border: 2px solid black;
+}
+
+.card {
+    width: 300px;
+    line-height: 25px;
+    padding: 30px;
+}
+
+.card h3 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.card p {
+    text-align: justify;
+}
